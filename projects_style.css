@@ -1,0 +1,67 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: white;
+  font-family: sans-serif;
+}
+
+.about{
+  margin-left: 15px;
+}
+
+/* صورة المشروع */
+.project_pic{
+  width: 40%;
+  float: right;
+}
+
+.project_pic img{
+  width: 90%;
+  height: 100%;
+  margin-right: 20px;
+  margin-top: 50px;
+  border: 1px solid gray;
+}
+
+/* معلومات المشروع */
+.project_profile{
+  width: 60%;
+  height: 100vh;
+  float: left;
+  padding: 0 30px;
+  margin-right: 30px; /* المسافة بين النص والصورة */
+  overflow: scroll;
+  overflow-x: hidden;
+  font-family: serif;
+}
+
+/* إخفاء شريط التمرير */
+.project_profile::-webkit-scrollbar{
+  width: 0;
+}
+
+/* قسم الشهادات */
+.certificates{
+  display: flex;
+  flex-direction: column;   /* يجعل العناصر تحت بعضها */
+  align-items: center;      /* توسيط العناصر */
+  gap: 10px;                /* مسافة بين الصورة والزر */
+  margin-top: 20px;
+}
+
+/* صورة الشهادة */
+.cert-img{
+  width: 200px;
+  height: auto;
+  border: 1px solid #ccc;
+  padding: 5px;
+}
+
+/* الزر */
+.certificates button{
+  margin-top: 5px;
+}

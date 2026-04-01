@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Certificate</title>
+  <link rel="stylesheet" href="projects_style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .project-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      margin: 2rem 0;
+      background-color: #f9f9f9;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .certificates {
+      flex: 0 0 350px;
+      max-width: 400px;
+    }
+
+    .cert-img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .project-profile {
+      flex: 1 1 400px;
+    }
+
+    .project-profile h1 {
+      color: #0d6efd;
+      margin-bottom: 1rem;
+    }
+
+    .project-profile ul {
+      margin-left: 1.5rem;
+      list-style-type: disc;
+    }
+
+    @media (max-width: 768px) {
+      .project-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="project-container">
+
+    <!-- الصورة مع تحريك بسيط لليسار باستخدام Bootstrap -->
+    <div class="certificates ms-n4 text-center">
+      <img src="images/certificate8.jpg" class="cert-img mb-3" alt="Certificate">
+
+      <a href="certificates/certificate8.pdf" target="_blank" class="d-block">
+        <button type="button" class="btn btn-primary">Open Certificate !!</button>
+      </a>
+    </div>
+
+    <!-- النص -->
+    <div class="project-profile ms-4">
+      <h1>Food Safety Management – ISO 22000</h1>
+
+      <p class="about">
+        This section highlights my understanding of <strong>Food Safety Management Systems</strong> based on the requirements of <strong>ISO 22000</strong>.
+        I focus on ensuring food safety across the entire food chain through effective management systems, risk-based thinking, and proper implementation of food safety controls.
+        These principles support <strong>hazard prevention</strong>, <strong>regulatory compliance</strong>, and <strong>continuous improvement</strong> to ensure safe food production and handling.
+      </p>
+
+      <h4>Skills:</h4>
+      <ul>
+        <li>Understanding ISO 22000 requirements for food safety management systems</li>
+        <li>Identifying and controlling food safety hazards throughout the food chain</li>
+        <li>Implementing prerequisite programs (PRPs) and operational control measures</li>
+        <li>Monitoring food safety processes and corrective actions</li>
+        <li>Maintaining documentation and ensuring compliance with food safety standards</li>
+      </ul>
+
+      <p><strong>Tools:</strong> Food safety management systems (FSMS), HACCP principles, internal audits, food safety documentation</p>
+
+      <a href="index.html" class="btn btn-primary mt-3">Back Home Page !!</a>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

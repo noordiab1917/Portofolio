@@ -1,0 +1,185 @@
+*{
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+}
+body{
+          background-color: white;
+          font-family: sans-serif;
+
+}
+.profile{
+          width: 40%;
+          float: right;
+}
+.profile img{
+          width: 100%;
+          height: 100%;
+          border-radius: 50%;
+          border-bottom: 5px solid gray;
+}
+.about{
+          margin-left: 15px ;
+}
+.profile-info{
+          width: 60%;
+          height: 100vh;
+          float: left;
+          padding: 0 30px;
+          overflow: scroll;
+          overflow-x: hidden;
+}
+.profile-info::-webkit-scrollbar{
+          width: 0;
+}
+.profile-info h1{
+          margin-top: 50px;
+          margin-bottom: 50px;
+}
+.social{
+          margin-top: 20px;
+          margin-left: 15px;
+
+}
+.social img{
+          width: 25px;
+          margin-right: 15px;
+          cursor: pointer;
+          transition: 2s;
+
+}
+.social img:hover{
+          transform: rotate(360deg);
+}
+.profile-info h2{
+          margin-top: 50px;
+          margin-bottom: 15px;
+}
+.services{
+  display: inline-flex;              /* بدل inline-block */
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 28%;
+  padding: 30px 10px;
+  margin: 2%;
+  text-align: center;
+  box-shadow: 0 0 15px rgb(37, 73, 214 , 0.18);
+  cursor: pointer;
+  min-height: 320px;                 /* ارتفاع ثابت */
+}
+
+.services img{
+  width: 60%;
+  margin: 10px auto;   /* auto يجعلها في المنتصف */
+  display: block;      /* مهم */
+  cursor: pointer;
+}
+
+
+.services small{
+  padding-top: 15px;
+  display: block;
+  margin-top: auto;                  /* يوازن المحتوى */
+  min-height: 90px;                  /* نفس مساحة النص */
+  line-height: 1.5;
+}
+
+
+/* .projects img{
+          width: 31%;
+          padding: 4px;
+          margin-bottom: 5px;
+          margin-left: 3px;
+          border: 1px solid gray;
+          cursor: pointer;
+
+} */
+.projects img{
+          width: 250px;       /* حجم ثابت للعرض */
+          height: 180px;      /* حجم ثابت للارتفاع */
+          object-fit: cover;  /* يملأ الصورة بدون تشويه */
+          padding: 4px;
+          margin: 5px;
+          border: 1px solid gray;
+          border-radius: 12px;  /* اختياري: زوايا مستديرة */
+          cursor: pointer;
+          transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projects img:hover{
+          transform: scale(1.05);
+          box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.form-box{
+          margin-top: 30px;
+}
+.input-group input{
+          width: 45%;
+          border: 0;
+          outline: none !important;
+          padding: 10px;
+          background-color: rgb(226 226 226);
+          margin: 2%;
+          display: inline-block;
+}
+.text-area textarea{
+          width: 95%;
+          border: 0;
+          outline: none !important;
+          padding: 10px;
+          background-color: rgb(226 226 226);
+          margin: 2%;
+
+}
+
+.sub{
+          border: 0;
+          outline: none !important;
+          padding: 10px;
+          background-color: rgb(45, 136, 192);
+          margin: 2%;
+          font-weight: bold;
+          color: white;
+          cursor: pointer;
+}
+.cont{
+          margin: 5% 0 5% 25%;
+          width: 65%;
+}
+.cont img{
+          width: 20px;
+          margin: -5px 10px;
+}
+.cont span{
+          margin: 3%;
+
+}
+.copy{
+          text-align: center;
+          margin-bottom: 30px;
+          color: gray;
+}
+
+@media only screen and (max-width:900px){
+          .profile-info{
+                    width: 95%;
+          }
+          .profile{
+                    width: 95%;
+          }
+          .profile img{
+                    width: 90%;
+          }
+          .services{
+                    width: 95%;
+                    margin-bottom: 15px;
+          }
+          .cont span{
+                    font-size: 10px;
+          }
+          .cont img{
+                    width: 12px;
+          }
+}
+

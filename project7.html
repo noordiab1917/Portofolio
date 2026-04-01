@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Certificate</title>
+  <link rel="stylesheet" href="projects_style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* تنسيق المشروع */
+    .project-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      margin: 2rem 0;
+      background-color: #f9f9f9;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .certificates {
+      margin-left: -25px; /* تحريك الصورة قليلاً إلى اليسار */
+    }
+
+    .cert-img {
+      width: 350px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    .project-profile {
+      flex: 1 1 400px;
+      margin-left: 1.5rem;
+    }
+
+    .project-profile h1 {
+      color: #0d6efd;
+      margin-bottom: 1rem;
+    }
+
+    .project-profile ul {
+      margin-left: 1.5rem;
+      list-style-type: disc;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .project-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .certificates {
+        margin-left: 0;
+        margin-bottom: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="project-container">
+
+  <div class="certificates">
+    <img src="images/certificate7.jpg" class="cert-img mb-3" alt="Certificate">
+
+    <a href="certificates/certificate7.pdf" target="_blank">
+      <button type="button" class="btn btn-primary">Open Certificate !!</button>
+    </a>
+  </div>
+
+  <div class="project-profile">
+    <h1>HACCP System Fundamentals – Hazard Analysis</h1>
+
+    <p class="about">
+      This section highlights my understanding of <strong>HACCP (Hazard Analysis and Critical Control Points)</strong> and its role in ensuring food safety.
+      I focus on identifying potential biological, chemical, and physical hazards in food production processes and implementing control measures to prevent contamination.
+      These principles support <strong>systematic hazard analysis</strong>, <strong>food safety assurance</strong>, and <strong>preventive control strategies</strong> throughout the food production chain.
+    </p>
+
+    <h4>Skills:</h4>
+    <ul>
+      <li>Understanding the principles and requirements of the HACCP system</li>
+      <li>Identifying biological, chemical, and physical hazards in food processes</li>
+      <li>Conducting hazard analysis and determining Critical Control Points (CCPs)</li>
+      <li>Establishing critical limits, monitoring procedures, and corrective actions</li>
+      <li>Verifying and documenting HACCP plans to ensure food safety compliance</li>
+    </ul>
+
+    <p><strong>Tools:</strong> Hazard analysis methods, CCP monitoring records, food safety documentation, verification and validation procedures</p>
+
+    <a href="index.html" class="btn btn-primary mt-3">Back Home Page !!</a>
+  </div>
+
+</div>
+
+</body>
+</html>
